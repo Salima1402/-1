@@ -1,0 +1,16 @@
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Введите первый катет: ");
+        double a = double.Parse(Console.ReadLine());
+
+        Console.Write("Введите второй катет: ");
+        double b = double.Parse(Console.ReadLine());
+
+        double c = Math.Sqrt(a * a + b * b);
+
+        Console.WriteLine($"Гипотенуза равна: {c}");
+    }
+}
